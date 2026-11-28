@@ -14,6 +14,7 @@ const Contact = lazy(() => import('../pages/Contact'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 const CaseStudy = lazy(() => import('../pages/CaseStudy'));
 const Resume = lazy(() => import('../pages/Resume'));
+const Sitemap = lazy(() => import('../pages/Sitemap'));
 
 export const router = createBrowserRouter([
   {
@@ -30,6 +31,7 @@ export const router = createBrowserRouter([
       { path: 'contact', element: <Contact /> },
       { path: 'case-studies/:slug', element: <CaseStudy /> },
       { path: 'resume/:persona?', element: <Resume /> },
+      { path: 'sitemap', element: <Sitemap /> },
       { path: '*', element: <NotFound /> },
     ],
   },

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://adarsh.dev/sitemap.xml
+Sitemap: https://mriga.adarshacharya.workers.dev/sitemap.xml

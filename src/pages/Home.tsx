@@ -41,7 +41,10 @@ const Home: React.FC = () => {
     (p) => p.status === 'In Progress',
   );
 
-  const originUrl = typeof window !== 'undefined' ? window.location.origin : 'https://adarsh.dev';
+  const originUrl =
+    typeof window !== 'undefined'
+      ? window.location.origin
+      : seo.siteUrl || 'https://mriga.adarshacharya.workers.dev';
 
   useDocumentMetadata({
     title: `${profile.name} | ${currentPersonaContent.title} Portfolio`,

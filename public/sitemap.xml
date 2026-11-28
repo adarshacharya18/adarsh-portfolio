@@ -1,66 +1,159 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://adarsh.dev/</loc>
+    <loc>https://mriga.adarshacharya.workers.dev/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://adarsh.dev/projects</loc>
+    <loc>https://mriga.adarshacharya.workers.dev/projects</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/experience</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://adarsh.dev/experience</loc>
+    <loc>https://mriga.adarshacharya.workers.dev/articles</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://adarsh.dev/articles</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/timeline</loc>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/certificates</loc>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/contact</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/resume</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/resume/swe</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/resume/backend</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/resume/fullstack</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/resume/wordpress</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://adarsh.dev/articles/sequence-modeling-creative-ai</loc>
-    <lastmod>July 15, 2026</lastmod>
+    <loc>https://mriga.adarshacharya.workers.dev/timeline</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://adarsh.dev/articles/database-performance-caching</loc>
-    <lastmod>July 15, 2026</lastmod>
+    <loc>https://mriga.adarshacharya.workers.dev/certificates</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://adarsh.dev/articles/concurrency-safe-checkouts</loc>
-    <lastmod>July 15, 2026</lastmod>
-    <priority>0.6</priority>
+    <loc>https://mriga.adarshacharya.workers.dev/contact</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/resume</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/sitemap</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/resume/swe</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/resume/backend</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/resume/fullstack</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/resume/wordpress</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/newshamlee-apparels-platform</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/quickfiller-job-copilot</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/leetcode-explainer-pipeline</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/spic-voice-copilot</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/global-spaces-platform</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/motorcycle-safety-academy-platform</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/enterprise-esign-platform</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/event-automation-sync-engine</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/ufc-custom-blocks-engine</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/case-studies/music-melody-generation-lstm-markov</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/articles/sequence-modeling-creative-ai</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/articles/database-performance-caching</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mriga.adarshacharya.workers.dev/articles/concurrency-safe-checkouts</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

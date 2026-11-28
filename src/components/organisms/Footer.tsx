@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import type { SocialLinkItem } from '../../types/socials';
 import socialsData from '../../data/socials.json';
 
@@ -11,7 +12,10 @@ const Footer: React.FC = () => {
         <div>
           &copy; {new Date().getFullYear()} Software Engineering Portfolio. All rights reserved.
         </div>
-        <div className="flex gap-6">
+        <div className="flex flex-wrap items-center justify-center gap-6">
+          <Link to="/sitemap" className="hover:text-text-primary transition">
+            Sitemap
+          </Link>
           {socials.map((link) => (
             <a
               key={link.name}

@@ -75,7 +75,10 @@ const Resume: React.FC = () => {
     profile.resumeUrl;
 
   const downloadFilename = `adarsh-acharya-resume-${activePersona}-2026.pdf`;
-  const originUrl = typeof window !== 'undefined' ? window.location.origin : 'https://adarsh.dev';
+  const originUrl =
+    typeof window !== 'undefined'
+      ? window.location.origin
+      : seo.siteUrl || 'https://mriga.adarshacharya.workers.dev';
   const canonicalPath = getResumeRoute(activePersona);
   const canonicalUrl = `${originUrl}${canonicalPath}`;
 

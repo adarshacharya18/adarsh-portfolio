@@ -2,31 +2,31 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Adarsh | Technical Articles &amp; Logs</title>
-  <link>https://adarsh.dev/articles</link>
+  <link>https://mriga.adarshacharya.workers.dev/articles</link>
   <description>Technical essays, architectural reviews, and tutorials on systems design.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Sep 2026 16:35:27 GMT</lastBuildDate>
-  <atom:link href="https://adarsh.dev/rss.xml" rel="self" type="application/rss+xml" />
+  <lastBuildDate>Sat, 28 Nov 2026 06:15:13 GMT</lastBuildDate>
+  <atom:link href="https://mriga.adarshacharya.workers.dev/rss.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Melodic Sequence Generation: Deep LSTMs vs. Probabilistic Markov Chains in Generative Music AI</title>
-    <link>https://adarsh.dev/articles/sequence-modeling-creative-ai</link>
-    <guid>https://adarsh.dev/articles/sequence-modeling-creative-ai</guid>
+    <link>https://mriga.adarshacharya.workers.dev/articles/sequence-modeling-creative-ai</link>
+    <guid>https://mriga.adarshacharya.workers.dev/articles/sequence-modeling-creative-ai</guid>
     <pubDate>Tue, 14 Jul 2026 18:30:00 GMT</pubDate>
     <description>A comparative study of deep recurrent sequence networks and probabilistic Markov models in music generation, analyzing training pipelines, mathematical foundations, and genre-specific performance.</description>
     <category>Systems Design</category>
   </item>
   <item>
     <title>Scaling Database Operations in WordPress: Optimizing Bulk Imports and Flat Query Caching</title>
-    <link>https://adarsh.dev/articles/database-performance-caching</link>
-    <guid>https://adarsh.dev/articles/database-performance-caching</guid>
+    <link>https://mriga.adarshacharya.workers.dev/articles/database-performance-caching</link>
+    <guid>https://mriga.adarshacharya.workers.dev/articles/database-performance-caching</guid>
     <pubDate>Tue, 14 Jul 2026 18:30:00 GMT</pubDate>
     <description>An exploration of relational normalization bottlenecks under heavy indexing, custom denormalized database caching, and SQL relevance-weighted candidate scoring.</description>
     <category>Backend Engineering</category>
   </item>
   <item>
     <title>Architecting Concurrency-Safe WordPress Checkouts: Overcoming Event Espresso SPCO Race Conditions</title>
-    <link>https://adarsh.dev/articles/concurrency-safe-checkouts</link>
-    <guid>https://adarsh.dev/articles/concurrency-safe-checkouts</guid>
+    <link>https://mriga.adarshacharya.workers.dev/articles/concurrency-safe-checkouts</link>
+    <guid>https://mriga.adarshacharya.workers.dev/articles/concurrency-safe-checkouts</guid>
     <pubDate>Tue, 14 Jul 2026 18:30:00 GMT</pubDate>
     <description>A deep dive into concurrency bottlenecks within the Event Espresso 4 Single-Page Checkout (SPCO) flow, implementing forced entity map cache invalidation, raw request self-healing, and direct database bypasses.</description>
     <category>Backend Engineering</category>

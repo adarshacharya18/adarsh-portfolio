@@ -6,7 +6,9 @@ import articlesData from '../data/articles.json';
 import ArticleDetailPresenter from '../components/organisms/ArticleDetailPresenter';
 import useDocumentMetadata from '../hooks/useDocumentMetadata';
 import JsonLd from '../components/atoms/JsonLd';
+import seoData from '../data/seo.json';
 import type { ArticleMeta } from '../types/article';
+import type { SeoConfig } from '../types/seo';
 
 // Import raw markdown contents statically using Vite ?raw query parameter
 import rawConcurrencyCheckouts from '../data/articles/concurrency-safe-checkouts.md?raw';
@@ -32,7 +34,9 @@ const ArticleDetail: React.FC = () => {
     return articles.filter((art) => articleMeta.relatedSlugs.includes(art.slug));
   }, [articleMeta, articles]);
 
-  const originUrl = typeof window !== 'undefined' ? window.location.origin : 'https://adarsh.dev';
+  const fallbackOrigin =
+    (seoData as unknown as SeoConfig).siteUrl || 'https://mriga.adarshacharya.workers.dev';
+  const originUrl = typeof window !== 'undefined' ? window.location.origin : fallbackOrigin;
 
   useDocumentMetadata({
     title: articleMeta ? `${articleMeta.title} | Technical Blog` : 'Article Not Found',

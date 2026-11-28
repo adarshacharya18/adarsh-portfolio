@@ -1,4 +1,5 @@
 {
+  "siteUrl": "https://mriga.adarshacharya.workers.dev",
   "default": {
     "title": "Adarsh | Software Engineer Portfolio",
     "description": "Premium software engineering portfolio with tailored recruiter views.",
@@ -31,6 +32,10 @@
   "resume": {
     "title": "Resume & Curriculum Vitae | Adarsh Acharya",
     "description": "Official software engineering resume and technical qualifications tailored for engineering teams and recruiters."
+  },
+  "sitemap": {
+    "title": "Sitemap | Developer Portfolio",
+    "description": "Structured directory of portfolio pages, engineering case studies, technical articles, and XML feeds."
   },
   "notFound": {
     "title": "Page Not Found | 404",

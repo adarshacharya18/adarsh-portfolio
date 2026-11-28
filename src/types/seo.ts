@@ -5,6 +5,7 @@ export interface SeoPageConfig {
 }
 
 export interface SeoConfig {
+  siteUrl?: string;
   default: SeoPageConfig;
   projects: SeoPageConfig;
   experience: SeoPageConfig;
@@ -13,5 +14,6 @@ export interface SeoConfig {
   certificates: SeoPageConfig;
   contact: SeoPageConfig;
   resume?: SeoPageConfig;
+  sitemap?: SeoPageConfig;
   notFound: SeoPageConfig & { buttonText: string };
 }

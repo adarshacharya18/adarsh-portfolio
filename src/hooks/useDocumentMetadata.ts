@@ -1,4 +1,6 @@
 import { useEffect } from 'react';
+import seoData from '../data/seo.json';
+import type { SeoConfig } from '../types/seo';
 
 interface MetadataProps {
   title: string;
@@ -73,7 +75,9 @@ export const useDocumentMetadata = ({
     ogTypeTag.setAttribute('content', ogType);
 
     // 7. OpenGraph Image & Twitter Image
-    const defaultImage = 'https://adarsh.dev/avatar.png'; // Fallback link
+    const fallbackOrigin =
+      (seoData as unknown as SeoConfig).siteUrl || 'https://mriga.adarshacharya.workers.dev';
+    const defaultImage = `${fallbackOrigin.replace(/\/+$/, '')}/avatar.png`;
     const targetImage = ogImage || defaultImage;
 
     let ogImageTag = document.querySelector('meta[property="og:image"]');

@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.20.0-sitemap-architecture-and-seo] - 2026-11-28
+
+### Added
+
+- **Visual Sitemap Page (`/sitemap`) & Search Console SEO Sitemap Upgrade**:
+  - Created `src/pages/Sitemap.tsx` and `src/components/organisms/SitemapPresenter.tsx` using data-driven directory cards sourced dynamically from `navigation.json`, `profile.json`, `projects.json`, `articles.json`, and `seo.json` with `CollectionPage` JSON-LD metadata.
+  - Registered lazy-loaded `/sitemap` route in `src/routes/index.tsx` and added a persistent footer link in `src/components/organisms/Footer.tsx`.
+  - Configured canonical `siteUrl` (`https://mriga.adarshacharya.workers.dev`) and `sitemap` page metadata in `src/data/seo.json` and `src/types/seo.ts`, removing legacy `https://adarsh.dev` fallbacks across pages and `useDocumentMetadata.ts` (and fixing case study canonical URLs from `/projects/:slug` to `/case-studies/:slug`).
+  - Upgraded `scripts/generate-rss.cjs` to generate valid W3C `YYYY-MM-DD` `<lastmod>` dates, include all dynamic `/case-studies/:slug` routes alongside persona resume tracks, articles, and `/sitemap`, sync `public/robots.txt`, and expose `<link rel="sitemap">` in `index.html`.
+  - Deployed Google Search Console HTML verification asset (`public/googlec7442bfa5f8ac80b.html`) protected by `.prettierignore`.
+
 ## [0.19.0-newshamlee-admin-screenshots-showcase] - 2026-11-19
 
 ### Added

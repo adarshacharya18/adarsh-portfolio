@@ -3,10 +3,12 @@ import { useParams, Link } from 'react-router-dom';
 import PageWrapper from '../components/organisms/PageWrapper';
 import Section from '../components/atoms/Section';
 import projectsData from '../data/projects.json';
+import seoData from '../data/seo.json';
 import CaseStudyPresenter from '../components/organisms/CaseStudyPresenter';
 import useDocumentMetadata from '../hooks/useDocumentMetadata';
 import JsonLd from '../components/atoms/JsonLd';
 import type { ProjectItem } from '../types/project';
+import type { SeoConfig } from '../types/seo';
 
 const CaseStudy: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -14,12 +16,14 @@ const CaseStudy: React.FC = () => {
 
   const project = projects.find((p) => p.slug === slug);
 
-  const originUrl = typeof window !== 'undefined' ? window.location.origin : 'https://adarsh.dev';
+  const fallbackOrigin =
+    (seoData as unknown as SeoConfig).siteUrl || 'https://mriga.adarshacharya.workers.dev';
+  const originUrl = typeof window !== 'undefined' ? window.location.origin : fallbackOrigin;
 
   useDocumentMetadata({
     title: project ? `${project.title} Case Study` : 'Case Study Not Found',
     description: project ? project.problem : 'Detailed software engineering project case study.',
-    canonicalUrl: project ? `${originUrl}/projects/${project.slug}` : undefined,
+    canonicalUrl: project ? `${originUrl}/case-studies/${project.slug}` : undefined,
   });
 
   if (!project) {
