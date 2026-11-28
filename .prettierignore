@@ -5,3 +5,4 @@ coverage
 *.local
 .env*
 package-lock.json
+public/google*.html
